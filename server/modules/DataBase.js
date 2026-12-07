@@ -10,6 +10,9 @@ exports.sequelize = new Sequelize(
         host: process.env.DATABASE_HOST,
         port: process.env.DATABASE_PORT,
         dialect: "mysql",
+        dialectOptions: {
+            allowPublicKeyRetrieval: true,
+        },
         logging:
             process.env.DATABASE_QUERY_LOGGING === "true"
                 ? (msg) => logger.dbLog(msg)
