@@ -10,7 +10,7 @@
         "@fortawesome/free-solid-svg-icons": "^7.3.0",
         "@fortawesome/vue-fontawesome": "^3.3.3",
         "@mdi/font": "7.4.47",
-        "@sentry/vue": "^11.23.0",
+        "@sentry/vue": "^11.27.0",
         "@tailwindcss/postcss": "^4.3.5",
         "@vitejs/plugin-vue": "^6.1.1",
         "core-js": "^3.21.1",
@@ -18,11 +18,11 @@
         "jquery": "^4.0.0",
         "mitt": "^3.0.0",
         "roboto-fontface": "*",
-        "sass": "^1.108.0",
+        "sass": "^1.109.0",
         "socket.io-client": "^4.8.4",
-        "vite": "^8.4.1",
+        "vite": "^8.4.2",
         "vue": "^3.5.47",
-        "vue-router": "^5.6.1",
+        "vue-router": "^5.7.1",
         "youtube-player": "^5.5.2"
     },
     "devDependencies": {
@@ -32,7 +32,7 @@
         "@tailwindcss/typography": "^0.5.8",
         "autoprefixer": "^10.6.1",
         "dotenv": "^18.0.9",
-        "postcss": "^8.5.34",
+        "postcss": "^8.5.35",
         "tailwind-scrollbar": "^4.0.2",
         "tailwindcss": "^4.1.17"
     },
