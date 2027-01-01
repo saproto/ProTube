@@ -22,10 +22,10 @@
         "concurrently": "^10.1.0",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.2.0",
-        "eslint-plugin-vue": "^10.11.1"
+        "eslint-plugin-vue": "^10.14.0"
     },
     "dependencies": {
-        "globals": "^17.15.0",
+        "globals": "^17.15.1",
         "prettier": "^3.10.2",
         "prettier-plugin-tailwindcss": "^0.8.0",
         "vite-plugin-eslint": "^1.8.1"
